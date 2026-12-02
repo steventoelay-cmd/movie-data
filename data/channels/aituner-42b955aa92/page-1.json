@@ -4,10 +4,10 @@
   "section": "channel",
   "page": 1,
   "totalItems": 27,
-  "hasNext": false,
+  "hasNext": true,
   "version": "e530a9e33c0825b4",
-  "generatedAt": "2026-12-01T00:02:55.527Z",
-  "lastUpdate": "2026-12-01T00:02:55.527Z",
+  "generatedAt": "2026-12-02T00:02:50.777Z",
+  "lastUpdate": "2026-12-02T00:02:50.777Z",
   "meta": {
     "compression": "none",
     "kind": "children",
