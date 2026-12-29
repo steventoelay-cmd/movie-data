@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "generatorVersion": "1.0.0",
-  "lastUpdate": "2026-12-28T00:01:38.266Z",
-  "generatedAt": "2026-12-28T00:00:03.724Z",
+  "lastUpdate": "2026-12-29T00:01:39.773Z",
+  "generatedAt": "2026-12-29T00:00:04.418Z",
   "sections": [
     "home",
     "myanmar",
@@ -10,7 +10,7 @@
     "channel",
     "tag"
   ],
-  "filesChanged": 134,
+  "filesChanged": 128,
   "version": null,
   "commitSha": null
 }
